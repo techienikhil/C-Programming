@@ -1,0 +1,5 @@
+1. C is basically associated with UNIX Operating systems
+2. It was developed by Martin Richards
+3. BCLP and B are type of typeless languages whereas C provided datatypes
+4. Expressions are created from operators and operands
+5. It provides control flow for well-structured programs 
