@@ -1,0 +1,9 @@
+1. use cc “filename”.c in termina to run the c code.
+2. A function contains statements 
+3. the 1st line #include <stdio.h> tells the compiler to include the information about the input or output
+4. when you have to call a function… you use something called arguments.
+5. printf is bascailly a function that prints output
+6. \n is basically used for getting into the new line
+7. \t is for tab and \b for backspace \ for the double quote, \\ for backlash 
+8. /*…*/ is basically a comment
+9.
