@@ -1,9 +1,41 @@
+---
+
 1. use cc “filename”.c in termina to run the c code.
 2. A function contains statements 
 3. the 1st line #include <stdio.h> tells the compiler to include the information about the input or output
 4. when you have to call a function… you use something called arguments.
-5. printf is bascailly a function that prints output
+5. printf is basically a function that prints output
 6. \n is basically used for getting into the new line
-7. \t is for tab and \b for backspace \ for the double quote, \\ for backlash 
-8. /*…*/ is basically a comment
-9.
+7. \t is for tab and used for proposing a black space in the string
+8. \b for backspace \ for the double quote, \\ for backlash 
+9. /*…*/ is basically a comment
+10. a deceleration of variable announces the properties of the given variable
+11. int is basically integer and float is rational number
+12. range of int is b/w -32768 to +32767 (my question over here → why ?)
+13. a float number is a 32bit quantity with six significant figures it means… you can’t extent future like 6.924486. And magnitude b/w 10^-38 and 10^+38
+14. char if for character, short is for short integer, long is for long integer, doubt is for double precision floating point
+15. **truncate → it’s basically something when you try to divide two numbers like 5/9… it does not give you the fractional part of the answer. This is also a common issue in the python. So in the case of 5/9… the output won’t be 0.5555… but in our case it would be 0 because it has been truncated. It’s a good thing to know about this and avoid any problems in the future.**
+16. the %d is basically used to print the variable in the printf statement
+17. Very important thing to know that the printf function is not the part of the C programming language, there is no input or output defined by the C programming language. printf function is just a fucntion that is normally accessable to the C programs
+18. Behavior of the printf function is defined as ANSI standard
+19. scanf function is the function that is requred for taking any input
+20.  It is to be noted that the value like 5.0/9.0 is not tauncated, this is because the value itself is in floating point
+21. in arithmetic operations, int + int = int, but int + float = float, because that integer is coverted into the float number. (Doubt → if it’s possible that the given int is converted into the float point, but why it’s not possible to get that float point to be converted into the integer number)
+22. %d means to print as a decimal number
+23. %f → prints as the floating point 
+24. %o → for octal 
+25. %x → hexadecimal
+26. %c → characters
+27. %s → string
+28. %% for printing % itself
+29. when we look into the for look, we have 3 things to be defined 
+a. the initial variable (it’s done before the loop is started)
+b. the 2nd part is basically the condition for the loop
+c. the inner statement like printf or x = x + 1
+30. Remember that when we are using the for loop for making the alogorithms… for loop is worked as below
+
+```
+for (initialization; condition; increment)
+```
+
+1. In C programming, `#define` is a **preprocessor directive**. It is used to create **macros**, which are essentially custom labels or abbreviations for numbers, strings, or snippets of code. Before your C code is actually compiled into machine language, a tool called the "preprocessor"
